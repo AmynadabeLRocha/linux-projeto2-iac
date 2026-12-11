@@ -47,8 +47,8 @@ Você também pode acessar `http://<IP-DO-SERVIDOR>` pelo navegador para visuali
 
 ## Créditos e Observação
 
-Projeto educacional desenvolvido durante o bootcamp da **Digital Innovation One (DIO)**, utilizando a aplicação base disponibilizada pelo instrutor **Denilson Bonatti** ([denilsonbonatti/linux-site-dio](https://github.com "denilsonbonatti linux-site-dio github")).
+Projeto educacional desenvolvido durante o bootcamp da **Digital Innovation One (DIO)**, utilizando a aplicação base disponibilizada pelo instrutor **Denilson Bonatti** ([denilsonbonatti/linux-site-dio](https://github.com)).
 
 ## Autor
 
-**Amynadabe L. Rocha** — [@AmynadabeLRocha](https://github.com "AmynadabeLRocha github")
+**Amynadabe L. Rocha** — [@AmynadabeLRocha](https://github.com)
