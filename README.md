@@ -1,8 +1,8 @@
 # Linux Projeto 2 — Infraestrutura como Código (IaC)
 
-![Bash](https://shields.io)
-![Linux](https://shields.io)
-![Apache](https://shields.io)
+![Bash](https://img.shields.io/badge/Bash-Shell_Script-4EAA25?logo=gnubash&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-Ubuntu%20%7C%20Debian-FCC624?logo=linux&logoColor=black)
+![Apache](https://img.shields.io/badge/Apache-HTTP_Server-D22128?logo=apache&logoColor=white)
 
 Script Bash que automatiza a atualização do servidor, a instalação do Apache e o deploy de uma aplicação web estática em ambientes Linux. Projeto desenvolvido para o curso de Linux da DIO.
 
@@ -20,7 +20,7 @@ O script realiza o download direto do repositório modelo e publica todo o front
 ## Como executar
 
 ```bash
-git clone https://github.com
+git clone https://github.com/AmynadabeLRocha/linux-projeto2-iac.git
 cd linux-projeto2-iac
 chmod +x script-iac2.sh
 sudo ./script-iac2.sh
@@ -47,8 +47,8 @@ Você também pode acessar `http://<IP-DO-SERVIDOR>` pelo navegador para visuali
 
 ## Créditos e Observação
 
-Projeto educacional desenvolvido durante o bootcamp da **Digital Innovation One (DIO)**, utilizando a aplicação base disponibilizada pelo instrutor **Denilson Bonatti** ([denilsonbonatti/linux-site-dio](https://github.com)).
+Projeto educacional desenvolvido durante o bootcamp da **Digital Innovation One (DIO)**, utilizando a aplicação base disponibilizada pelo instrutor **Denilson Bonatti** ([denilsonbonatti/linux-site-dio](https://github.com/denilsonbonatti/linux-site-dio)).
 
 ## Autor
 
-**Amynadabe L. Rocha** — [@AmynadabeLRocha](https://github.com)
+**Amynadabe L. Rocha** — [@AmynadabeLRocha](https://github.com/AmynadabeLRocha)
